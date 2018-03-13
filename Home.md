@@ -1,4 +1,4 @@
-# **MVC Project - Developer ( Model, View Controller )
+# **MVC Project - Developer 
 
 ## P16158110
 ## My Role: Developer
@@ -26,6 +26,5 @@ and there is a well-established logical flow of code.
 * Debug programs by testing for and fixing errors
 * Good structure of code
 * Use code libraries, which are collections of independent lines of code, to simplify the writing
-
-
-The role is responsible for designing and coding.From the design layout to function and according to a scenario specifications. Strive to create visually appealing sites that feature user-friendly design and clear navigation.
+* Designing and coding. From the design layout to function and according to a scenario specifications
+* Strive to create visually appealing sites that feature user-friendly design and clear navigation.
